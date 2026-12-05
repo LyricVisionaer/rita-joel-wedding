@@ -206,30 +206,19 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
 footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
 .hero .date{position:relative}
 
-/* Fotos */
+/* Fotos: gerahmtes Portraet und weich auslaufende Bilder */
 .portrait{width:min(420px,100%);margin:0 auto 44px;padding:10px;border:1px solid var(--gold);border-radius:999px 999px 0 0;box-shadow:0 30px 60px -36px rgba(0,0,0,.7)}
 .portrait img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gal a{display:block;padding:5px;border:1px solid var(--gold-soft);background:var(--card);min-width:0;transition:transform .3s,border-color .3s}
-.gal a:hover{transform:translateY(-4px);border-color:var(--gold)}
-.gal img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
-.gal a.wide{grid-column:span 2}
-.gal a.wide img{aspect-ratio:4/3}
-#lb{border:0;padding:0;background:transparent;width:100vw;height:100vh;height:100dvh;max-width:100vw;max-height:100dvh}
-#lb[open]{display:grid;place-items:center}
-#lb::backdrop{background:rgba(14,22,16,.94)}
-#lb img{max-width:calc(100vw - 24px);max-height:calc(100dvh - 130px);border:1px solid var(--gold)}
-#lb button{position:absolute;margin:0;width:48px;height:48px;padding:0;font-size:22px;line-height:1}
-#lb .lb-x{top:12px;right:12px}
-#lb .lb-p{bottom:12px;left:calc(50% - 60px)}
-#lb .lb-n{bottom:12px;left:calc(50% + 12px)}
-
+.blend{margin:0 auto;padding:0}
+.blend img{display:block;width:100%;height:auto;filter:brightness(.9) sepia(.12);-webkit-mask-image:radial-gradient(ellipse closest-side,#000 35%,rgba(0,0,0,.75) 60%,rgba(0,0,0,.28) 82%,transparent 99%);mask-image:radial-gradient(ellipse closest-side,#000 35%,rgba(0,0,0,.75) 60%,rgba(0,0,0,.28) 82%,transparent 99%)}
+.blend.wide{width:min(940px,108%);margin-left:50%;transform:translateX(-50%)}
+.blend.tall{width:min(620px,100%)}
+footer .blend{width:min(680px,112%);margin-left:50%;transform:translateX(-50%);margin-top:-40px;margin-bottom:-10px}
 /* reveal */
 .anim .rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .anim .rv.in{opacity:1;transform:none}
 
 @media (max-width:560px){
-  .gal{grid-template-columns:repeat(2,1fr);gap:8px}.gal a{padding:3px}
   section{padding-block:66px}
   .timeline::before{left:12px}.timeline li{margin-left:40px;padding:20px 18px}.timeline li::before{left:-37px;width:16px;height:16px}.timeline li::after{display:none}
   .timeline time{font-size:30px}
@@ -266,7 +255,7 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
 
 <div id="prog"></div>
 <nav><div class="wrap">
-  <a href="#grosser-tag">Grosser Tag</a><a href="#fotos">Fotos</a><a href="#wegbeschreibung">So findet ihr zu uns</a><a href="#wunschliste">Wunschliste</a><a href="#anmeldung">Anmeldung</a><a href="#beitraege">Beiträge</a><a href="#kontakt">Kontakt</a>
+  <a href="#grosser-tag">Grosser Tag</a><a href="#wegbeschreibung">So findet ihr zu uns</a><a href="#wunschliste">Wunschliste</a><a href="#anmeldung">Anmeldung</a><a href="#beitraege">Beiträge</a><a href="#kontakt">Kontakt</a>
 </div></nav>
 
 <header class="hero">
@@ -326,30 +315,7 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
   <p class="when">Samstag, 1. Mai 2027 · 13:00 Uhr · Lützelflüh</p>
 </div></section>
 
-<section id="fotos" class="alt"><div class="wrap">
-  <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
-  <h2>Unsere Momente</h2>
-  <p class="sub">Tippt auf ein Bild, um es gross anzusehen.</p>
-  <div class="gal">
-      <a href="bilder/foto02.jpg"><img src="bilder/foto02.jpg" alt="Tanz im Wald" loading="lazy"></a>
-      <a href="bilder/foto03.jpg"><img src="bilder/foto03.jpg" alt="Auf dem Baum am See" loading="lazy"></a>
-      <a href="bilder/foto04.jpg"><img src="bilder/foto04.jpg" alt="Umarmung im Herbstlaub" loading="lazy"></a>
-      <a href="bilder/foto05.jpg"><img src="bilder/foto05.jpg" alt="Hinter dem Baum" loading="lazy"></a>
-      <a href="bilder/foto06.jpg"><img src="bilder/foto06.jpg" alt="Huckepack auf dem Steg" loading="lazy"></a>
-      <a href="bilder/foto07.jpg"><img src="bilder/foto07.jpg" alt="Strahlend am Wasser" loading="lazy"></a>
-      <a href="bilder/foto11.jpg"><img src="bilder/foto11.jpg" alt="Stirn an Stirn" loading="lazy"></a>
-      <a href="bilder/foto12.jpg"><img src="bilder/foto12.jpg" alt="Gemeinsam zum See" loading="lazy"></a>
-      <a class="wide" href="bilder/foto13.jpg"><img src="bilder/foto13.jpg" alt="H&auml;nde mit Verlobungsring" loading="lazy"></a>
-      <a class="wide" href="bilder/foto14.jpg"><img src="bilder/foto14.jpg" alt="Kuss am See" loading="lazy"></a>
-  </div>
-</div></section>
-
-<dialog id="lb" aria-label="Foto">
-  <img alt="">
-  <button type="button" class="lb-x" aria-label="Schliessen">&#10005;</button>
-  <button type="button" class="lb-p" aria-label="Vorheriges Foto">&#8249;</button>
-  <button type="button" class="lb-n" aria-label="N&auml;chstes Foto">&#8250;</button>
-</dialog>
+<figure class="blend wide"><img src="bilder/foto14.jpg" alt="Kuss am See" loading="lazy"></figure>
 
 <div class="verse"><div class="wrap"><figure class="vcard alt"><div class="medal"><svg aria-hidden="true"><use href="#m-sun"/></svg></div><blockquote>Dies ist der Tag, den der Herr macht; lasst uns freuen und fröhlich an ihm sein.</blockquote><svg class="vorn" aria-hidden="true"><use href="#orn"/></svg><figcaption>Psalm 118,24</figcaption></figure></div></div>
 
@@ -371,6 +337,8 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
     </ol>
   </div>
 </div></section>
+
+<figure class="blend tall"><img src="bilder/foto12.jpg" alt="Rita und Joel gehen gemeinsam zum See" loading="lazy"></figure>
 
 <div class="verse"><div class="wrap"><figure class="vcard"><div class="medal"><svg aria-hidden="true"><use href="#m-path"/></svg></div><blockquote>Herr, zeige mir deine Wege und lehre mich deine Steige!</blockquote><svg class="vorn" aria-hidden="true"><use href="#orn"/></svg><figcaption>Psalm 25,4</figcaption></figure></div></div>
 
@@ -409,6 +377,8 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
 
 <div class="verse"><div class="wrap"><figure class="vcard alt"><div class="medal"><svg aria-hidden="true"><use href="#m-heart"/></svg></div><blockquote>Darum nehmt einander an, wie Christus euch angenommen hat, zu Gottes Lob.</blockquote><svg class="vorn" aria-hidden="true"><use href="#orn"/></svg><figcaption>Römer 15,7</figcaption></figure></div></div>
 
+<figure class="blend tall"><img src="bilder/foto06.jpg" alt="Rita und Joel huckepack auf dem Steg" loading="lazy"></figure>
+
 <section id="beitraege"><div class="wrap">
   <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
   <h2>Beiträge</h2>
@@ -434,11 +404,12 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
 
 <footer>
   <div class="wrap">
+    <figure class="blend"><img src="bilder/foto13.jpg" alt="H&auml;nde mit Verlobungsring" loading="lazy"></figure>
     <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
     <div class="fnames">Rita &amp; Joel</div>
     <p class="fdate">1. Mai 2027 · Lützelflüh</p>
     <blockquote>Der Herr segne dich und behüte dich; der Herr lasse sein Angesicht leuchten über dir und sei dir gnädig.<cite>4. Mose 6,24–25</cite></blockquote>
-    <div class="flinks"><a href="#grosser-tag">Grosser Tag</a><a href="#fotos">Fotos</a><a href="#wegbeschreibung">Anreise</a><a href="#wunschliste">Wunschliste</a><a href="#anmeldung">Anmeldung</a><a href="#beitraege">Beiträge</a><a href="#kontakt">Kontakt</a></div>
+    <div class="flinks"><a href="#grosser-tag">Grosser Tag</a><a href="#wegbeschreibung">Anreise</a><a href="#wunschliste">Wunschliste</a><a href="#anmeldung">Anmeldung</a><a href="#beitraege">Beiträge</a><a href="#kontakt">Kontakt</a></div>
     <p class="fine">Mit Liebe gestaltet. Wir freuen uns auf euch.</p>
   </div>
 </footer>
@@ -502,18 +473,6 @@ footer .fnames{padding:.1em .25em .35em;margin:-.1em 0 -.35em}
     init();draw();
     addEventListener('resize',function(){init();if(reduce)draw()});
     if('IntersectionObserver' in window){new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!run){run=true;draw()}run=v}).observe(cv)}
-  }
-  /* Fotos gross ansehen */
-  var lb=document.getElementById('lb'),pics=[].slice.call(document.querySelectorAll('.gal a')),cur=0;
-  if(lb.showModal){
-    var big=lb.querySelector('img');
-    function show(i){cur=(i+pics.length)%pics.length;big.src=pics[cur].href;big.alt=pics[cur].querySelector('img').alt}
-    pics.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i);lb.showModal()})});
-    lb.querySelector('.lb-x').addEventListener('click',function(){lb.close()});
-    lb.querySelector('.lb-p').addEventListener('click',function(){show(cur-1)});
-    lb.querySelector('.lb-n').addEventListener('click',function(){show(cur+1)});
-    lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
-    lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
   }
   /* Anmeldung: Formular (FormSubmit) und WhatsApp */
   var form=document.getElementById('rsvp'),note=document.getElementById('rsvp-note'),wa=document.getElementById('wa');
