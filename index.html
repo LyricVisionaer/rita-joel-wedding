@@ -2,7 +2,8 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#2c3e32">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Rita und Joel heiraten am 1. Mai 2027 in L&uuml;tzelfl&uuml;h.">
@@ -14,13 +15,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap">
 <style>
 /* Layout: arched hero with gold seal and drifting petals, scalloped green bands, deep-green countdown and footer, framed scripture cards */
-:root{color-scheme:light;
-  --bg:#f6f9f4; --band:#e4eee0; --card:#ffffff; --fg:#2a382d; --muted:#5b6f5f;
-  --accent:#86ac8b; --accent-deep:#46704f; --line:#cddac8; --on-accent:#ffffff; --verse-bg:#d5e5d1;
-  --gold:#b8975a; --gold-soft:#d6c18f; --gold-deep:#8a6b2c; --on-gold:#2b2111;
-  --gold-grad:linear-gradient(135deg,#d8bf80 0%,#a98445 50%,#d8bf80 100%);
-  --shine:linear-gradient(100deg,#a8832f 0%,#e9d089 25%,#a8832f 50%,#e9d089 75%,#a8832f 100%);
-  --deep:#2b4532; --deep-2:#37563f; --on-deep:#f1ead3; --gold-lit:#e7cf93;
+:root{color-scheme:dark;
+  --bg:#2c3e32; --band:#354a3b; --card:#3d5443; --fg:#f0f5ec; --muted:#c0d1c1;
+  --accent:#9cc3a2; --accent-deep:#bfe0c3; --line:#56705c; --on-accent:#1f2d23; --verse-bg:#354a3b;
+  --gold:#d4b673; --gold-soft:#8d7a4c; --gold-deep:#e6cd8c; --on-gold:#2b2111;
+  --gold-grad:linear-gradient(135deg,#ecd9a0 0%,#c29d52 50%,#ecd9a0 100%);
+  --shine:linear-gradient(100deg,#c9a24f 0%,#f6e4a8 25%,#c9a24f 50%,#f6e4a8 75%,#c9a24f 100%);
+  --deep:#1f2e24; --deep-2:#2a3d30; --on-deep:#f1ead3; --gold-lit:#ecd599;
   --display:"Cormorant Garamond",Georgia,serif; --body:"Jost",system-ui,sans-serif; --script:"Pinyon Script","Snell Roundhand",cursive;
 }
 *{box-sizing:border-box}
@@ -159,7 +160,7 @@ input,select,textarea{font:inherit;font-weight:300;color:var(--fg);background:va
 input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 30%,transparent)}
 .choice{display:flex;gap:12px;flex-wrap:wrap}
 .choice label{display:flex;align-items:center;gap:8px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--fg);border:1px solid var(--line);background:var(--bg);padding:10px 16px}
-.choice input{width:auto}
+.choice input{width:auto;accent-color:var(--gold)}
 form button{justify-self:center;padding:14px 34px}
 .note{text-align:center;color:var(--muted);font-size:15px;min-height:1.6em;margin:0}
 
@@ -347,9 +348,9 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
     <button type="submit">Anmeldung senden</button>
     <p class="note" id="rsvp-note" role="status"></p>
   </form>
-  <p style="text-align:center;margin:18px 0 0;color:var(--muted)">oder direkt an Corina &amp; Raffael</p>
-  <p style="text-align:center;margin:0"><a class="btn" id="wa" href="https://wa.me/41798464293" target="_blank" rel="noopener">Per WhatsApp anmelden</a></p>
-  <p style="text-align:center;margin:8px 0 0;color:var(--muted);font-size:15px">079 846 42 93</p>
+  <p style="text-align:center;margin:18px 0 0;color:var(--muted)">oder direkt an Rita &amp; Joel</p>
+  <p style="text-align:center;margin:0"><a class="btn" id="wa" href="https://wa.me/41767937060" target="_blank" rel="noopener">Per WhatsApp anmelden</a></p>
+  <p style="text-align:center;margin:8px 0 0;color:var(--muted);font-size:15px">076 793 70 60</p>
   </div>
 </div></section>
 
@@ -370,7 +371,7 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
   <h2>Kontakt</h2>
   <p class="sub">F&uuml;r die Hochzeit selbst sind wir da, f&uuml;r Organisatorisches helfen euch Corina, Raffael und Andrin.</p>
   <div class="cards three">
-    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></div><span class="tag">Zur Hochzeit</span><h3>Rita &amp; Joel</h3><p><a href="mailto:rita.muehlemann@outlook.com" style="overflow-wrap:anywhere">rita.muehlemann@outlook.com</a></p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></div><span class="tag">Zur Hochzeit</span><h3>Rita &amp; Joel</h3><p><a href="mailto:rita.muehlemann@outlook.com" style="overflow-wrap:anywhere">rita.muehlemann@outlook.com</a></p><p><a href="https://wa.me/41767937060" target="_blank" rel="noopener">WhatsApp 076 793 70 60</a></p></div>
     <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><span class="tag">Organisatorisches</span><h3>Corina &amp; Raffael</h3><p><a href="tel:+41798464293">079 846 42 93</a></p><p><a href="mailto:bearth-huber@hotmail.com" style="overflow-wrap:anywhere">bearth-huber@hotmail.com</a></p></div>
     <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><span class="tag">Organisatorisches</span><h3>Andrin</h3><p><a href="tel:+41792298464">079 229 84 64</a></p></div>
   </div>
@@ -453,7 +454,7 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
   var form=document.getElementById('rsvp'),note=document.getElementById('rsvp-note'),wa=document.getElementById('wa');
   function waLink(){
     var e=form.elements,t='Hallo, Anmeldung zur Hochzeit von Rita & Joel am 1. Mai 2027.\nName(n): '+e.Name.value+'\nAntwort: '+e.Antwort.value+'\nPersonen: '+e.Personen.value+(e.Nachricht.value?'\nNachricht: '+e.Nachricht.value:'');
-    wa.href='https://wa.me/41798464293?text='+encodeURIComponent(t);
+    wa.href='https://wa.me/41767937060?text='+encodeURIComponent(t);
   }
   form.addEventListener('input',waLink);form.addEventListener('change',waLink);waLink();
   form.addEventListener('submit',function(ev){
