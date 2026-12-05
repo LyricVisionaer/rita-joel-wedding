@@ -2,6 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Rita und Joel heiraten am 1. Mai 2027 in L&uuml;tzelfl&uuml;h.">
@@ -13,7 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap">
 <style>
 /* Layout: arched hero with gold seal and drifting petals, scalloped green bands, deep-green countdown and footer, framed scripture cards */
-:root{
+:root{color-scheme:light;
   --bg:#f6f9f4; --band:#e4eee0; --card:#ffffff; --fg:#2a382d; --muted:#5b6f5f;
   --accent:#86ac8b; --accent-deep:#46704f; --line:#cddac8; --on-accent:#ffffff; --verse-bg:#d5e5d1;
   --gold:#b8975a; --gold-soft:#d6c18f; --gold-deep:#8a6b2c; --on-gold:#2b2111;
@@ -22,20 +23,6 @@
   --deep:#2b4532; --deep-2:#37563f; --on-deep:#f1ead3; --gold-lit:#e7cf93;
   --display:"Cormorant Garamond",Georgia,serif; --body:"Jost",system-ui,sans-serif; --script:"Pinyon Script","Snell Roundhand",cursive;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#17201a; --band:#1d2920; --card:#243227; --fg:#e8f0e6; --muted:#a3b6a6;
-  --accent:#8fb795; --accent-deep:#a9cfae; --line:#33453a; --on-accent:#17201a; --verse-bg:#223127;
-  --gold:#d4b673; --gold-soft:#6e5e3a; --gold-deep:#dcc27f; --on-gold:#2b2111;
-  --gold-grad:linear-gradient(135deg,#ecd9a0 0%,#c29d52 50%,#ecd9a0 100%);
-  --shine:linear-gradient(100deg,#c9a24f 0%,#f6e4a8 25%,#c9a24f 50%,#f6e4a8 75%,#c9a24f 100%);
-  --deep:#0f1812; --deep-2:#16231a; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#17201a; --band:#1d2920; --card:#243227; --fg:#e8f0e6; --muted:#a3b6a6;
-  --accent:#8fb795; --accent-deep:#a9cfae; --line:#33453a; --on-accent:#17201a; --verse-bg:#223127;
-  --gold:#d4b673; --gold-soft:#6e5e3a; --gold-deep:#dcc27f; --on-gold:#2b2111;
-  --gold-grad:linear-gradient(135deg,#ecd9a0 0%,#c29d52 50%,#ecd9a0 100%);
-  --shine:linear-gradient(100deg,#c9a24f 0%,#f6e4a8 25%,#c9a24f 50%,#f6e4a8 75%,#c9a24f 100%);
-  --deep:#0f1812; --deep-2:#16231a; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.7;margin:0;overflow-x:hidden}
@@ -337,8 +324,8 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
   <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
   <h2>Wunschliste</h2>
   <div class="frame prose">
-    <p>Das schönste Geschenk ist, dass ihr mit uns feiert. Wenn ihr uns trotzdem etwas mitgeben möchtet, freuen wir uns über einen Beitrag für unseren gemeinsamen Start.</p>
-    <p style="color:var(--muted)">Weitere Angaben folgen.</p>
+    <p>Das sch&ouml;nste Geschenk ist, dass ihr mit uns feiert. Eine Wunschliste im eigentlichen Sinn haben wir nicht.</p>
+    <p>Wenn ihr uns etwas schenken m&ouml;chtet, freuen wir uns &uuml;ber einen Batzen f&uuml;r unsere Hochzeitsreise oder einen finanziellen Zustupf.</p>
     <p class="mini">Einen fröhlichen Geber hat Gott lieb.<small>2. Korinther 9,7</small></p>
   </div>
 </div></section>
@@ -346,7 +333,24 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
 <section id="anmeldung"><div class="wrap">
   <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
   <h2>An- / Abmeldung</h2>
-  <div class="frame prose"><p style="margin:0">Die An- und Abmeldung wird in K&uuml;rze freigeschaltet.</p></div>
+  <p class="sub">Bitte meldet euch bis zum <strong>31. M&auml;rz 2027</strong> an oder ab, per Formular oder WhatsApp.</p>
+  <div class="frame">
+  <form id="rsvp">
+    <label for="names">Name(n)<input id="names" name="Name" required autocomplete="name"></label>
+    <div class="choice" role="radiogroup" aria-label="Zusage oder Absage">
+      <label><input type="radio" name="Antwort" value="Wir kommen gerne" checked> Wir kommen gerne</label>
+      <label><input type="radio" name="Antwort" value="Leider nicht dabei"> Leider nicht dabei</label>
+    </div>
+    <label for="num">Anzahl Personen<select id="num" name="Personen"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 oder mehr</option></select></label>
+    <label for="msg">Nachricht (optional)<textarea id="msg" name="Nachricht" rows="3"></textarea></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <button type="submit">Anmeldung senden</button>
+    <p class="note" id="rsvp-note" role="status"></p>
+  </form>
+  <p style="text-align:center;margin:18px 0 0;color:var(--muted)">oder direkt an Corina &amp; Raffael</p>
+  <p style="text-align:center;margin:0"><a class="btn" id="wa" href="https://wa.me/41798464293" target="_blank" rel="noopener">Per WhatsApp anmelden</a></p>
+  <p style="text-align:center;margin:8px 0 0;color:var(--muted);font-size:15px">079 846 42 93</p>
+  </div>
 </div></section>
 
 <div class="verse"><div class="wrap"><figure class="vcard alt"><div class="medal"><svg aria-hidden="true"><use href="#m-heart"/></svg></div><blockquote>Darum nehmt einander an, wie Christus euch angenommen hat, zu Gottes Lob.</blockquote><svg class="vorn" aria-hidden="true"><use href="#orn"/></svg><figcaption>Römer 15,7</figcaption></figure></div></div>
@@ -356,7 +360,7 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
   <h2>Beiträge</h2>
   <div class="frame prose">
     <p>Habt ihr ein Lied, ein Gedicht, ein Spiel, ein Foto oder eine Idee für unseren Tag? Wir freuen uns über jeden Beitrag.</p>
-    <p style="color:var(--muted)">Ansprechperson: folgt</p>
+    <p style="color:var(--muted)">Meldet euch daf&uuml;r bei Corina &amp; Raffael (079 846 42 93) oder bei Andrin (079 229 84 64).</p>
     <p class="mini">Singt Gott dankbar in euren Herzen mit Psalmen, Lobgesängen und geistlichen Liedern.<small>Kolosser 3,16</small></p>
   </div>
 </div></section>
@@ -364,11 +368,11 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
 <section id="kontakt" class="alt"><div class="wrap">
   <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
   <h2>Kontakt</h2>
-  <p class="sub">Habt ihr Fragen? Meldet euch jederzeit bei uns.</p>
+  <p class="sub">F&uuml;r die Hochzeit selbst sind wir da, f&uuml;r Organisatorisches helfen euch Corina, Raffael und Andrin.</p>
   <div class="cards three">
-    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></div><span class="tag">E-Mail</span><p class="big">folgt</p></div>
-    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><span class="tag">Telefon &amp; WhatsApp</span><p class="big">folgt</p></div>
-    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-home"/></svg></div><span class="tag">Postadresse</span><p class="big">folgt</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-mail"/></svg></div><span class="tag">Zur Hochzeit</span><h3>Rita &amp; Joel</h3><p><a href="mailto:rita.muehlemann@outlook.com" style="overflow-wrap:anywhere">rita.muehlemann@outlook.com</a></p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><span class="tag">Organisatorisches</span><h3>Corina &amp; Raffael</h3><p><a href="tel:+41798464293">079 846 42 93</a></p><p><a href="mailto:bearth-huber@hotmail.com" style="overflow-wrap:anywhere">bearth-huber@hotmail.com</a></p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><span class="tag">Organisatorisches</span><h3>Andrin</h3><p><a href="tel:+41792298464">079 229 84 64</a></p></div>
   </div>
 </div></section>
 
@@ -445,6 +449,24 @@ footer .fine{font-size:14px;color:color-mix(in srgb,var(--on-deep) 60%,transpare
     addEventListener('resize',function(){init();if(reduce)draw()});
     if('IntersectionObserver' in window){new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!run){run=true;draw()}run=v}).observe(cv)}
   }
+  /* Anmeldung: Formular (FormSubmit) und WhatsApp */
+  var form=document.getElementById('rsvp'),note=document.getElementById('rsvp-note'),wa=document.getElementById('wa');
+  function waLink(){
+    var e=form.elements,t='Hallo, Anmeldung zur Hochzeit von Rita & Joel am 1. Mai 2027.\nName(n): '+e.Name.value+'\nAntwort: '+e.Antwort.value+'\nPersonen: '+e.Personen.value+(e.Nachricht.value?'\nNachricht: '+e.Nachricht.value:'');
+    wa.href='https://wa.me/41798464293?text='+encodeURIComponent(t);
+  }
+  form.addEventListener('input',waLink);form.addEventListener('change',waLink);waLink();
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var btn=form.querySelector('button'),data={_subject:'Anmeldung Hochzeit Rita & Joel',_template:'table'};
+    new FormData(form).forEach(function(v,k){data[k]=v});
+    btn.disabled=true;note.textContent='Wird gesendet ...';
+    fetch('https://formsubmit.co/ajax/rita.muehlemann@outlook.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json()})
+      .then(function(j){if(String(j.success)!=='true')throw new Error();note.textContent='Danke! Eure Antwort wurde gesendet.';form.reset();waLink()})
+      .catch(function(){note.textContent='Das Senden hat nicht geklappt. Bitte meldet euch per WhatsApp an.'})
+      .then(function(){btn.disabled=false});
+  });
 })();
 </script>
 </body>
